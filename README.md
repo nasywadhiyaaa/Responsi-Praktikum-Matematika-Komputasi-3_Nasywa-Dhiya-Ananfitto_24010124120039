@@ -1,0 +1,2 @@
+# Responsi-Praktikum-Matematika-Komputasi-3_Nasywa-Dhiya-Ananfitto_24010124120039
+Judul : Klasifikasi Keselamatan Penumpang Titanic Menggunakan Regresi Logistik dan Decision Tree. Data : Dawson, R. J. MacG. (1995), berjudul The "Unusual Episode" Data Revisited, yang diterbitkan dalam Journal of Statistics Education, 3(3). Metode : Regresi Logistik (Logistic Regression) dan  Decision Tree (Pohon Keputusan)
